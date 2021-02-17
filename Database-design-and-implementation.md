@@ -160,7 +160,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
     </tbody></table>
 
 
-  <h1>comments</h1>
+ 
 <h1>comments</h1>
 <TABLE BORDER=1>
     <TR>
@@ -228,7 +228,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
     </TR>
 </TABLE>
 
- <h1>content_genres</h1>
+ 
 <h1>content_genres</h1>
 <TABLE BORDER=1>
     <TR>
@@ -260,7 +260,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
     </TR>
 </TABLE>
 
-<h1>contents</h1>
+ 
 <h1>contents</h1>
 <TABLE BORDER=1>
     <TR>
@@ -355,7 +355,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
     </TR>
 </TABLE>
 
-<h1>countries</h1>
+ 
 <h1>countries</h1>
 <TABLE BORDER=1>
     <TR>
@@ -386,7 +386,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>Name of country</TD>
     </TR>
 </TABLE> 
- <h1>favorite_movies</h1>
+ 
  
 <h1>favorite_movies</h1>
 <TABLE BORDER=1>
@@ -419,7 +419,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>Id of movie he/she added to favorites</TD>
     </TR>
 </TABLE>
- <h1>friends</h1>
+ 
 <h1>friends</h1>
 <TABLE BORDER=1>
     <TR>
@@ -468,7 +468,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>Id of user that has been requested</TD>
     </TR>
 </TABLE>
- <h1>genres</h1>
+ 
 
 <h1>genres</h1>
 <TABLE BORDER=1>
@@ -500,7 +500,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>Genre name</TD>
     </TR>
 </TABLE>
-<h1>likes</h1>
+ 
 
 <h1>likes</h1>
 <TABLE BORDER=1>
@@ -532,7 +532,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>Id of comment which has been liked</TD>
     </TR>
 </TABLE>
-<h1>profile_genres</h1>
+ 
 <h1>profile_genres</h1>
 <TABLE BORDER=1>
     <TR>
@@ -564,7 +564,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
     </TR>
 </TABLE>
 
- <h1>profiles</h1>
+ 
 <h1>profiles</h1>
 <TABLE BORDER=1>
     <TR>
@@ -632,7 +632,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
     </TR>
 </TABLE>
 
- <h1>ratings</h1>
+ 
 
 <h1>ratings</h1>
 <TABLE BORDER=1>
@@ -682,7 +682,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>User that has given rating</TD>
     </TR>
 </TABLE>
-<h1>users</h1>
+ 
 
 <h1>users</h1>
 <TABLE BORDER=1>
