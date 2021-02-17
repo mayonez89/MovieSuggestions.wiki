@@ -160,503 +160,597 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
     </tbody></table>
 
 
-                        <h1>comments</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>PRI</td>
-        <td>NULL</td>
-        <td>auto_increment</td>
-    </tr>
-    <tr>
-        <td>text</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>content_id</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>user_id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>created_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>updated_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>content_genres</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>content_id</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>genre_id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>contents</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>slug</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>title</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>trailer_url</td>
-        <td>varchar(255)</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>description</td>
-        <td>varchar(255)</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>director</td>
-        <td>varchar(255)</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>release_date</td>
-        <td>varchar(255)</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>deleted_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>created_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>updated_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>countries</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>code</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>name</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>favorite_movies</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>user_id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>content_id</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>friends</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>PRI</td>
-        <td>NULL</td>
-        <td>auto_increment</td>
-    </tr>
-    <tr>
-        <td>status</td>
-        <td>enum('new','accepted','rejected','blocked')</td>
-        <td>NO</td>
-        <td></td>
-        <td>new</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>requester</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>requested</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>genres</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>PRI</td>
-        <td>NULL</td>
-        <td>auto_increment</td>
-    </tr>
-    <tr>
-        <td>name</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>likes</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>user_id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>comment_id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>profile_genres</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>profile_id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>genre_id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>profiles</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>PRI</td>
-        <td>NULL</td>
-        <td>auto_increment</td>
-    </tr>
-    <tr>
-        <td>name</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>age</td>
-        <td>int</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>gender</td>
-        <td>varchar(255)</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>country_id</td>
-        <td>varchar(255)</td>
-        <td>YES</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>deleted_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>ratings</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>PRI</td>
-        <td>NULL</td>
-        <td>auto_increment</td>
-    </tr>
-    <tr>
-        <td>value</td>
-        <td>int unsigned</td>
-        <td>NO</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>content_id</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>user_id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>MUL</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>                                <h1>users</h1>
-<table border="1">
-    <tbody><tr>
-        <th>Field</th>
-        <th>Type</th>
-        <th>Null</th>
-        <th>Key</th>
-        <th>Default</th>
-        <th>Extra</th>
-    </tr>
-    <tr>
-        <td>id</td>
-        <td>bigint unsigned</td>
-        <td>NO</td>
-        <td>PRI</td>
-        <td>NULL</td>
-        <td>auto_increment</td>
-    </tr>
-    <tr>
-        <td>email</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td>UNI</td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>password</td>
-        <td>varchar(255)</td>
-        <td>NO</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>deleted_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>created_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>updated_at</td>
-        <td>timestamp</td>
-        <td>YES</td>
-        <td></td>
-        <td>NULL</td>
-        <td></td>
-    </tr>
-</tbody></table>            </div>
+  <h1>comments</h1>
+<h1>comments</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>PRI</TD>
+        <TD>NULL</TD>
+        <TD>auto_increment</TD>
+        <TD>unique Id for every entry</TD>
+    </TR>
+    <TR>
+        <TD>text</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Comment text</TD>
+    </TR>
+    <TR>
+        <TD>content_id</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of a movie on to which this comment belongs</TD>
+    </TR>
+    <TR>
+        <TD>user_id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>User who commented</TD>
+    </TR>
+    <TR>
+        <TD>created_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Time of comment</TD>
+    </TR>
+    <TR>
+        <TD>updated_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Time when comment updated</TD>
+    </TR>
+</TABLE>
+
+ <h1>content_genres</h1>
+<h1>content_genres</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>content_id</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of movies/content</TD>
+    </TR>
+    <TR>
+        <TD>genre_id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of movie genre</TD>
+    </TR>
+</TABLE>
+
+<h1>contents</h1>
+<h1>contents</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>slug</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Slug</TD>
+    </TR>
+    <TR>
+        <TD>title</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Movie title</TD>
+    </TR>
+    <TR>
+        <TD>trailer_url</TD>
+        <TD>varchar(255)</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>URL for the trailer</TD>
+    </TR>
+    <TR>
+        <TD>description</TD>
+        <TD>varchar(255)</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD> Movie description</TD>
+    </TR>
+    <TR>
+        <TD>director</TD>
+        <TD>varchar(255)</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Director of the movie</TD>
+    </TR>
+    <TR>
+        <TD>release_date</TD>
+        <TD>varchar(255)</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Year in which movie was released</TD>
+    </TR>
+    <TR>
+        <TD>deleted_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Entry delete date</TD>
+    </TR>
+    <TR>
+        <TD>created_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Entry create date</TD>
+    </TR>
+    <TR>
+        <TD>updated_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Entry update date</TD>
+    </TR>
+</TABLE>
+
+<h1>countries</h1>
+<h1>countries</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>code</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Short code for country</TD>
+    </TR>
+    <TR>
+        <TD>name</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Name of country</TD>
+    </TR>
+</TABLE> 
+ <h1>favorite_movies</h1>
+ 
+<h1>favorite_movies</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>user_id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>User id of the person</TD>
+
+    </TR>
+    <TR>
+        <TD>content_id</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of movie he/she added to favorites</TD>
+    </TR>
+</TABLE>
+ <h1>friends</h1>
+<h1>friends</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>PRI</TD>
+        <TD>NULL</TD>
+        <TD>auto_increment</TD>
+        <TD>Unique Id of an entry</TD>
+    </TR>
+    <TR>
+        <TD>status</TD>
+        <TD>enum('new','accepted','rejected','blocked')</TD>
+        <TD>NO</TD>
+        <TD></TD>
+        <TD>new</TD>
+        <TD></TD>
+        <TD>Status of friend request</TD>
+    </TR>
+    <TR>
+        <TD>requester</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of user that has requested</TD>
+    </TR>
+    <TR>
+        <TD>requested</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of user that has been requested</TD>
+    </TR>
+</TABLE>
+ <h1>genres</h1>
+
+<h1>genres</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>PRI</TD>
+        <TD>NULL</TD>
+        <TD>auto_increment</TD>
+        <TD>Unique Id for each entry</TD>
+    </TR>
+    <TR>
+        <TD>name</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Genre name</TD>
+    </TR>
+</TABLE>
+<h1>likes</h1>
+
+<h1>likes</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>user_id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of user who liked</TD>
+    </TR>
+    <TR>
+        <TD>comment_id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of comment which has been liked</TD>
+    </TR>
+</TABLE>
+<h1>profile_genres</h1>
+<h1>profile_genres</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>profile_id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of user</TD>
+    </TR>
+    <TR>
+        <TD>genre_id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of genres he/she preferes</TD>
+    </TR>
+</TABLE>
+
+ <h1>profiles</h1>
+<h1>profiles</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>PRI</TD>
+        <TD>NULL</TD>
+        <TD>auto_increment</TD>
+        <TD>Unique Id of user profile</TD>
+    </TR>
+    <TR>
+        <TD>name</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Name of user</TD>
+    </TR>
+    <TR>
+        <TD>age</TD>
+        <TD>int</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Age of user</TD>
+    </TR>
+    <TR>
+        <TD>gender</TD>
+        <TD>varchar(255)</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Gender of user</TD>
+    </TR>
+    <TR>
+        <TD>country_id</TD>
+        <TD>varchar(255)</TD>
+        <TD>YES</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of country he/she resides</TD>
+    </TR>
+    <TR>
+        <TD>deleted_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Profile deleted time </TD>
+    </TR>
+</TABLE>
+
+ <h1>ratings</h1>
+
+<h1>ratings</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>PRI</TD>
+        <TD>NULL</TD>
+        <TD>auto_increment</TD>
+        <TD>Unique Id of entry</TD>
+    </TR>
+    <TR>
+        <TD>value</TD>
+        <TD>int unsigned</TD>
+        <TD>NO</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Rating</TD>
+    </TR>
+    <TR>
+        <TD>content_id</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Id of a movie that has been rated </TD>
+    </TR>
+    <TR>
+        <TD>user_id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>User that has given rating</TD>
+    </TR>
+</TABLE>
+<h1>users</h1>
+
+<h1>users</h1>
+<TABLE BORDER=1>
+    <TR>
+        <TH>Field</TH>
+        <TH>Type</TH>
+        <TH>Null</TH>
+        <TH>Key</TH>
+        <TH>Default</TH>
+        <TH>Extra</TH>
+        <TH>Description</TH>
+    </TR>
+    <TR>
+        <TD>id</TD>
+        <TD>bigint unsigned</TD>
+        <TD>NO</TD>
+        <TD>PRI</TD>
+        <TD>NULL</TD>
+        <TD>auto_increment</TD>
+        <TD> Unique Id of each entry</TD>
+    </TR>
+    <TR>
+        <TD>email</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD>UNI</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Email of a user</TD>
+    </TR>
+    <TR>
+        <TD>password</TD>
+        <TD>varchar(255)</TD>
+        <TD>NO</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Password of user</TD>
+    </TR>
+    <TR>
+        <TD>deleted_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Entry delete time</TD>
+    </TR>
+    <TR>
+        <TD>created_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Entry create time</TD>
+    </TR>
+    <TR>
+        <TD>updated_at</TD>
+        <TD>timestamp</TD>
+        <TD>YES</TD>
+        <TD></TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Entry update time</TD>
+    </TR>
+</TABLE>
+   </div>
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
