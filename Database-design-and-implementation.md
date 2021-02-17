@@ -279,7 +279,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>MUL</TD>
         <TD>NULL</TD>
         <TD></TD>
-        <TD>Slug</TD>
+        <TD>ID in string format</TD>
     </TR>
     <TR>
         <TD>title</TD>
@@ -389,7 +389,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
  
  
 <h1>favorite_movies</h1>
-<TABLE BORDER=1>
+ <TABLE BORDER=1>
     <TR>
         <TH>Field</TH>
         <TH>Type</TH>
