@@ -747,6 +747,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
    </div>
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/ER_diagram.png"></img>
 
 ## Database implementation
 ---
