@@ -132,7 +132,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
             <td> This tabel is used to store countries</td>
         </tr>
         <tr>
-            <td>favorite_movies</td>
+            <td>favorite_movies *</td>
             <td>This tabel is used to store favourite movies of user</td>
         </tr>
         <tr>
