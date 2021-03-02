@@ -236,8 +236,8 @@ This API is used to obtain movie information based on information provided by ot
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Application backend feature discussion with others| Hadi Mir| 4-5 hrs| 
+|Application frontend feature discussion with others| Hadi Mir| 2-3 hrs| 
 |||| 
 |||| 
 |||| 
