@@ -120,11 +120,11 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
               <td>This tabel is used to store all comments</td>
         </tr>
         <tr>
-            <td>content_genres</td>
+            <td>content_genres *</td>
             <td>This tabel is used to store whcih movie belong to which genres </td>
         </tr>
         <tr>
-            <td>contents</td>
+            <td>contents *</td>
             <td>This tabel is used to store the movies </td>
         </tr>
         <tr>
@@ -140,7 +140,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
             <td>This tabel is used to keep track of friends that user have </td>
         </tr>
         <tr>
-            <td>genres</td>
+            <td>genres *</td>
             <td>This tabel is used to store all genres</td>
         </tr>
         <tr>
@@ -152,15 +152,15 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
             <td> This tabel is used to store user prefered genres</td>
         </tr>
         <tr>
-            <td>profiles</td>
+            <td>profiles *</td>
             <td>This tabel is used to store information about user</td>
         </tr>
         <tr>
-            <td>ratings</td>
+            <td>ratings *</td>
             <td> This tabel is used to store the rating given by a user to a movie</td>
         </tr>
         <tr>
-            <td>users</td>
+            <td>users *</td>
             <td> This tabel contains login information of users</td>
         </tr>
     </tbody></table>
