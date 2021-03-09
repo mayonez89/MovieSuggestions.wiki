@@ -91,9 +91,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: We have decided to implement an API through which a client can be recommended movies based on his/her taste. Simply put our API will ask about the user's preferences on registration and later with our API, we can recommend him/her movies. The main functionalities include user registration, recording user preferences, and search.  
+:pencil2: We have decided to implement an API through which a client can be suggested movies or he/she can search for movies. Simply put our API will ask about the user's preferences on registration and later with our API, we can suggest him/her movies. The main functionalities include user registration, recording user preferences, and search.  
 
-We want to implement this API because it could be used to power any open-source application. And a developer may be interested in this API because he can use the data gathered by this API to do Data Analysis on it and that way, he can maybe want to build a YouTube video recommender
+We want to implement this API because it could be used to power any open-source application. And a developer may be interested in this API because he can use the data gathered by this API to do Data Analysis on it and that way, he can maybe want to build a YouTube video recommender/suggestor
 
 ## Main concepts and relations
 ---
