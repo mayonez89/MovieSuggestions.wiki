@@ -120,11 +120,11 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
               <td>This tabel is used to store all comments</td>
         </tr>
         <tr>
-            <td>content_genres</td>
+            <td>content_genres *</td>
             <td>This tabel is used to store whcih movie belong to which genres </td>
         </tr>
         <tr>
-            <td>contents</td>
+            <td>contents *</td>
             <td>This tabel is used to store the movies </td>
         </tr>
         <tr>
@@ -132,7 +132,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
             <td> This tabel is used to store countries</td>
         </tr>
         <tr>
-            <td>favorite_movies</td>
+            <td>favorite_movies *</td>
             <td>This tabel is used to store favourite movies of user</td>
         </tr>
         <tr>
@@ -140,7 +140,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
             <td>This tabel is used to keep track of friends that user have </td>
         </tr>
         <tr>
-            <td>genres</td>
+            <td>genres *</td>
             <td>This tabel is used to store all genres</td>
         </tr>
         <tr>
@@ -152,15 +152,15 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
             <td> This tabel is used to store user prefered genres</td>
         </tr>
         <tr>
-            <td>profiles</td>
+            <td>profiles *</td>
             <td>This tabel is used to store information about user</td>
         </tr>
         <tr>
-            <td>ratings</td>
+            <td>ratings *</td>
             <td> This tabel is used to store the rating given by a user to a movie</td>
         </tr>
         <tr>
-            <td>users</td>
+            <td>users *</td>
             <td> This tabel contains login information of users</td>
         </tr>
     </tbody></table>
@@ -894,8 +894,12 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Plan the DB structure|Arnold Ujhazi|1 day|
+|Create migrations and models|Arnold Ujhazi|2 days| 
+|Generate exports (visuals - ER model & HTML DB image)|Arnold Ujhazi|2 hours| 
+|Write the README.md for the backend|Arnold Ujhazi|2 hours| 
+|Look up and "seed" example data to the DB (3 tables)|Arnold Ujhazi|4 hours| 
+|Write example tests to cover each scenario (minimalistic, so it can be reused)|Arnold Ujhazi|1 day|
+|Added dummy data in DB |Hadi Mir| 5 hrs|
+|Planned DB tables and columns with other members|Hadi Mir| 1 day|
+|Filled up the description of tables and individual columns |Hadi Mir| 2 hrs| 
