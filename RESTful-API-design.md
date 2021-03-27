@@ -121,7 +121,8 @@ You can get a maximum of 2.5 points after completing this section.
 |Resource Name 2       |              |                      |
 
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: 
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/pwp.png"></img>
 
 
 
