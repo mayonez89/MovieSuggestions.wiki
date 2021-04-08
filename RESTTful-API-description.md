@@ -141,7 +141,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *The API helps the users to select the next movie they are going to watch, based on their profiles, recorded history, and the filters they provide for their current search. A user has a profile with information about movie preferences. A user profile will have 0 or more movie preferences. A movie is described with a title, director, genre, release year, description. A movie can have 0 or many view history, 0 or many ratings, 0 or many comments.*
+:pencil2: *The API helps the users to select the next movie they are going to watch, based on their profiles, recorded history, and the filters they provide for their current search. A user has a profile with information about movie preferences. A user profile will have 0 or more movie preferences. A movie is described with a title, director, genre, release year, description. A movie can have 0 or many view history, 0 or many ratings.*
 
 
 
@@ -182,7 +182,7 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Our API can be integrated with the web app and a mobile app. The functionality that a client will provide will be first it will be used to display UI and the response of our API in a proper way. Moreover, these clients can be the primary  source of our data gathering process as the user will be interacting with the client and not the API directly.*
+:pencil2: *Our API can be integrated with the web app and a mobile app. The functionality that a client will provide will be first it will be used to display UI and the response of our API in a proper way. Moreover, these clients can be the primary source of our data gathering process as the user will be interacting with the client and not the API directly.*
 
 
 
