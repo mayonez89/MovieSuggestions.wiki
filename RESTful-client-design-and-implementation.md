@@ -75,6 +75,9 @@ You can get a maximum of 1.0 points in this section:
 
 </details>
 
+We have implemented the client side so that we can provide interface for a user to use our application. The client is powered by our APIs and 
+database. We have used the React library for the front end. For end user to use our system for the movie suggestions an interface or GUI is must and that is what we have done in application client.Every screen of the GUI uses REST APIs at one point or another form user login to content retreval.
+
 ---
 
 ### Functional requirements
