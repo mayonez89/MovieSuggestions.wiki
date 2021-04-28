@@ -117,8 +117,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|contents              |     api/contents                      | access all the movies             |
+|content               |     api/contents/{content}            | access individual resource                  |
+|Genres                |     api/genres                       | access all the genres (useful for admin) |
+|Content Genres        |api/contents/{content}/genres          | access genres for individual content |
+|Genre                 |     api/genres/{genre}                | access individual genres |
+|profiles              | api/profiles                           | access all the profiles (for admin) |
+|profile               |api/profiles/{profile} | access individual profile|
 
 
 :pencil2: 
@@ -270,7 +275,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
+<a>/api/documentation</a>
 
 
 ## REST conformance
