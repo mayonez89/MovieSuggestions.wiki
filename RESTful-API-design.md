@@ -162,14 +162,40 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
 
+|     **Methods**    | **URL**|**Location**| 
+|:------: |:------:|:-----:|
+| POST      | api/contents                                | App\Http\Controllers\ContentController@store                |
+| GET       | api/contents                                | App\Http\Controllers\ContentController@index                |
+| DELETE    | api/contents/{content}                      | App\Http\Controllers\ContentController@destroy              |
+| PUT  | api/contents/{content}                      | App\Http\Controllers\ContentController@update               |
+| GET  | api/contents/{content}                      | App\Http\Controllers\ContentController@show                 |
+| PUT       | api/contents/{content}/genres               | App\Http\Controllers\ContentGenreController@update          |
+| GET  | api/contents/{content}/genres               | App\Http\Controllers\ContentGenreController@index           |
+| POST      | api/contents/{content}/ratings              | App\Http\Controllers\RatingController@store                 |
+| GET  | api/contents/{content}/ratings              | App\Http\Controllers\RatingController@index                 |
+| PUT | api/contents/{content}/ratings/{rating}     | App\Http\Controllers\RatingController@update                |
+| GET  | api/documentation                           | L5Swagger\Http\Controllers\SwaggerController@api            |
+| GET  | api/genres                                  | App\Http\Controllers\GenreController@index                  |
+| POST      | api/genres                                  | App\Http\Controllers\GenreController@store                  |
+| GET  | api/genres/{genre}                          | App\Http\Controllers\GenreController@show                   |
+| PUT | api/genres/{genre}                          | App\Http\Controllers\GenreController@update                 |
+| DELETE    | api/genres/{genre}                          | App\Http\Controllers\GenreController@destroy                |
+| POST      | api/login                                   | App\Http\Controllers\LoginController@login                  |
+| POST      | api/logout                                  | App\Http\Controllers\LoginController@logout                 |
+| GET  | api/oauth2-callback                         | L5Swagger\Http\Controllers\SwaggerController@oauth2Callback |
+| POST      | api/profiles                                | App\Http\Controllers\ProfileController@store                |
+| GET  | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@show                 |
+| PUT | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@update               |
+| DELETE    | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@destroy              |
+| GET  | api/profiles/{profile}/favorites            | App\Http\Controllers\FavoritesController@index              |
+| POST      | api/profiles/{profile}/favorites            | App\Http\Controllers\FavoritesController@store              |
+| DELETE    | api/profiles/{profile}/favorites/{favorite} | App\Http\Controllers\FavoritesController@destroy            |
+| POST      | api/register                                | App\Http\Controllers\RegisterController@register            |
+| GET  | api/search                                  | App\Http\Controllers\SearchController@search                |
+| GET  | api/test-login                              | App\Http\Controllers\LoginController@test                   |
+| GET  | docs/asset/{asset}                          | L5Swagger\Http\Controllers\SwaggerAssetController@index     |
+| GET  | docs/{jsonFile?}                            | L5Swagger\Http\Controllers\SwaggerController@docs           | 
 
 
 ## API design
