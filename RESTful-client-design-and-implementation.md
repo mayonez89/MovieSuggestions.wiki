@@ -94,7 +94,12 @@ Provide a use case diagram of your application. For each case, specify which is 
 </bloquote>
 
 </details>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/func1.png"></img>
 
+<strong> Following use cases are after login </strong>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/func2.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/func3.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/func4.png"></img>
 ---
 
 ---
