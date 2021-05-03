@@ -120,7 +120,7 @@ You can get a maximum of 2.0 points in this section:
 :pencil2: *Write here your text*
 
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/func1.png"></img>
-<strong> Following use cases are after login </strong>
+<strong> Following use cases are after login </strong> <br/>
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/func2.png"></img>
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/func3.png"></img>
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/func4.png"></img>
