@@ -200,6 +200,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/swflow.png"></img>
+
 ## Client implementation
 
 ---
