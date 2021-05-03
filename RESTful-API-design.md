@@ -193,9 +193,9 @@ ___
 | GET  | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@show                 |
 | PUT | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@update               |
 | DELETE    | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@destroy              |
-| GET  | api/profiles/{profile}/favorites            | App\Http\Controllers\FavoritesController@index              |
-| POST      | api/profiles/{profile}/favorites            | App\Http\Controllers\FavoritesController@store              |
-| DELETE    | api/profiles/{profile}/favorites/{favorite} | App\Http\Controllers\FavoritesController@destroy            |
+| GET | api/users/{user}/favorites | App\Http\Controllers\FavoritesController@index |
+| POST | api/users/{user}/favorites | App\Http\Controllers\FavoritesController@store |
+| DELETE | api/users/{user}/favorites/{favorite} | App\Http\Controllers\FavoritesController@destroy |
 | POST      | api/register                                | App\Http\Controllers\RegisterController@register            |
 | GET  | api/search                                  | App\Http\Controllers\SearchController@search                |
 | GET  | api/test-login                              | App\Http\Controllers\LoginController@test                   |
