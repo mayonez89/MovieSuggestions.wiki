@@ -162,6 +162,11 @@ You can get a maximum of 1.5 points in this section:
 ---
 
 :pencil2: *Add your diagrams here*
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/1.jpg"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/2.jpg"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/3.jpg"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/4.jpg"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/5.jpg"></img>
 
 ### Screen workflow
 
