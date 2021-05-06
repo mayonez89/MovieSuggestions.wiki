@@ -156,6 +156,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
+The main difficulty that we faced was the shortage of team members as one of the member dropped out in the middle of project without contributing anything. We would like to say that documenting the project was a bit hard as it asked for so much details, actual work did not contribute much to the grade it was all about documentation. Also setting projects separately for every team member was a little troublesome it would have been easy if we could have a centralized database. 
 
 
 
