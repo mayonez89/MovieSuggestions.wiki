@@ -76,6 +76,40 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
+| Method    | URI                                     | Action                                                      |
+|:-------------------: |:------------:|:--------------------:|
+| GET  | /                                       | Closure                                                     |
+| GET  | api/contents                            | App\Http\Controllers\ContentController@index                |
+| POST      | api/contents                            | App\Http\Controllers\ContentController@store                |
+| DELETE    | api/contents/{content}                  | App\Http\Controllers\ContentController@destroy              |
+| GET  | api/contents/{content}                  | App\Http\Controllers\ContentController@show                 |
+| PUT | api/contents/{content}                  | App\Http\Controllers\ContentController@update               |
+| PUT       | api/contents/{content}/genres           | App\Http\Controllers\ContentGenreController@update          |
+| GET  | api/contents/{content}/genres           | App\Http\Controllers\ContentGenreController@index           |
+| POST      | api/contents/{content}/ratings          | App\Http\Controllers\RatingController@store                 |
+| GET  | api/contents/{content}/ratings          | App\Http\Controllers\RatingController@index                 |
+| PUT | api/contents/{content}/ratings/{rating} | App\Http\Controllers\RatingController@update                |
+| GET  | api/documentation                       | L5Swagger\Http\Controllers\SwaggerController@api            |
+| POST      | api/genres                              | App\Http\Controllers\GenreController@store                  |
+| GET  | api/genres                              | App\Http\Controllers\GenreController@index                  |
+| GET  | api/genres/{genre}                      | App\Http\Controllers\GenreController@show                   |
+| PUT | api/genres/{genre}                      | App\Http\Controllers\GenreController@update                 |
+| DELETE    | api/genres/{genre}                      | App\Http\Controllers\GenreController@destroy                |
+| POST      | api/login                               | App\Http\Controllers\LoginController@login                  |
+| POST      | api/logout                              | App\Http\Controllers\LoginController@logout                 |
+| GET  | api/oauth2-callback                     | L5Swagger\Http\Controllers\SwaggerController@oauth2Callback |
+| POST      | api/profiles                            | App\Http\Controllers\ProfileController@store                |
+| DELETE    | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@destroy              |
+| GET  | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@show                 |
+| PUT | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@update               |
+| POST      | api/register                            | App\Http\Controllers\RegisterController@register            |
+| GET  | api/search                              | App\Http\Controllers\SearchController@search                |
+| GET  | api/test-login                          | App\Http\Controllers\LoginController@test                   |
+| GET  | api/users/{user}/favorites              | App\Http\Controllers\FavoritesController@index              |
+| POST      | api/users/{user}/favorites              | App\Http\Controllers\FavoritesController@store              |
+| DELETE    | api/users/{user}/favorites/{favorite}   | App\Http\Controllers\FavoritesController@destroy            |
+| GET| docs/asset/{asset}                      | L5Swagger\Http\Controllers\SwaggerAssetController@index     |
+| GET  | docs/{jsonFile?}                        | L5Swagger\Http\Controllers\SwaggerController@docs           |
 
 
 ## Resources implementation
