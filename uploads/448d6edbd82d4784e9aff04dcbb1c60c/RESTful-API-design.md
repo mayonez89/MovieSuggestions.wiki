@@ -347,6 +347,6 @@ Every addressable unit carries an address/can be accessed via the URI. Each obje
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Made resource relation diagram| Hadi Mir| 3 hrs| 
-|||| 
+|tested APIs locally| Hadi Mir| 1 day| 
 |||| 
 |||| 
