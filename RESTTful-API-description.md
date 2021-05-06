@@ -227,7 +227,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *<a href="http://www.omdbapi.com/">http://www.omdbapi.com/</a>
 
-This API is used to obtain movie information based on information provided by other users. Clients using this API: <a href="https://emby.media/" target="_blank">Emby</a>, <a href="https://key.video/" target="_blank">Key Video</a>, <a href="https://gowatch.io" target="_blank">GoWatch</a>,… 
+The OMDb API is a web service to obtain movie information, It uses RESTful architecture, and all content and images on the site are contributed and maintained by the users and not by any central organization. The main functionality of OMDb is that you can search for the movies and get the required information. OMDb can be integrated to create a movie ranking or recommender system just like ours the API provides a free version in which a user is allowed to have 1000 API calls daily.  
+
 
  *
 
@@ -238,6 +239,6 @@ This API is used to obtain movie information based on information provided by ot
 |:------: |:----------:|:----------------:|
 |Application backend feature discussion with others| Hadi Mir| 4-5 hrs| 
 |Application frontend feature discussion with others| Hadi Mir| 2-3 hrs| 
-|||| 
+|Existing tech survey| Hadi Mir| 3 hrs| 
 |||| 
 |||| 
