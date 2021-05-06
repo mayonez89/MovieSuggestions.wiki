@@ -77,6 +77,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: *Write here your text*
+Our application can be improved in multiple ways both on client side and on server side. For the client we would like to improve the UI by making it responsive and add better visuals and use the hypermedia in every request and for server side we would like to add more functionality such as profile based search,comments, ratings etc. moreover we would like to develop multiple clients such as mobile apps. 
 
 
 
