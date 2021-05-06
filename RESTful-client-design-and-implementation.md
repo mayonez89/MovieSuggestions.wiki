@@ -286,8 +286,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Created diagrams| Hadi Mir| 2hrs| 
+|UI setup | Hadi Mir| 3 hrs| 
+|UI development| Hadi Mir| 6 days| 
+|API integration| Hadi Mir| 4 days| 
+|testing locally| Hadi Mir|2 days|
+||| 
