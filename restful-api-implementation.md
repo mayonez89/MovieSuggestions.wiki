@@ -235,7 +235,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|API local testing| Hadi Mir| 5 hrs| 
 |||| 
 |||| 
 |||| 
