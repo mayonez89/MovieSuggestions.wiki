@@ -348,5 +348,5 @@ Every addressable unit carries an address/can be accessed via the URI. Each obje
 |:------: |:----------:|:----------------:|
 |Made resource relation diagram| Hadi Mir| 3 hrs| 
 |tested APIs locally| Hadi Mir| 1 day| 
-|||| 
+|edge case discussion with team | Hadi Mir| 5 hrs| 
 |||| 
