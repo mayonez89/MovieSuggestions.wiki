@@ -601,13 +601,13 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>Name of user</TD>
     </TR>
     <TR>
-        <TD>age</TD>
-        <TD>int</TD>
+        <TD>birth_date</TD>
+        <TD>date</TD>
         <TD>YES</TD>
         <TD></TD>
         <TD>NULL</TD>
         <TD></TD>
-        <TD>Age of user</TD>
+        <TD>birthdate of user</TD>
     </TR>
     <TR>
         <TD>gender</TD>
@@ -635,6 +635,15 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
         <TD>NULL</TD>
         <TD></TD>
         <TD>Profile deleted time </TD>
+    </TR>
+    <TR>
+        <TD>user_id</TD>
+        <TD>int</TD>
+        <TD>NO</TD>
+        <TD>MUL</TD>
+        <TD>NULL</TD>
+        <TD></TD>
+        <TD>Foreign key to connect users profile</TD>
     </TR>
 </TABLE>
 
