@@ -117,7 +117,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
-
+We would have planned it better and not made it hard for ourselves. However, during the project, we got a good idea about hypermedia and its uses and we realized the importance of documentation as well.
 
 
 ## Comments about the project
