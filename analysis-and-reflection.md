@@ -195,7 +195,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
-
+There is a lot of room for improvement in this course. Before enrolling course, we had a different expectation from the course as we thought it would be more about coding regardless of that we enjoyed the exercises and lectures also we learned a lot of new stuff such as HATEOAS etc. The recorded lectures were pretty helpful during the course.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
