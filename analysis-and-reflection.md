@@ -200,8 +200,8 @@ There is a lot of room for improvement in this course. Before enrolling course, 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Editing wiki| Hadi Mir| 10 hrs| 
+|Editing Wiki|Arnold| 10 hrs| 
 |||| 
 |||| 
 |||| 
