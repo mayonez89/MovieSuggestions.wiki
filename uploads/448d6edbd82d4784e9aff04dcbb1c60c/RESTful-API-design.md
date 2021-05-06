@@ -346,7 +346,7 @@ Every addressable unit carries an address/can be accessed via the URI. Each obje
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Made diagram| Hadi Mir| 3 hrs| 
+|Made resource relation diagram| Hadi Mir| 3 hrs| 
 |||| 
 |||| 
 |||| 
