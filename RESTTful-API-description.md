@@ -182,7 +182,16 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Our API can be integrated with the web app and a mobile app. The functionality that a client will provide will be first it will be used to display UI and the response of our API in a proper way. Moreover, these clients can be the primary source of our data gathering process as the user will be interacting with the client and not the API directly.*
+:pencil2: *Our API can be integrated with the web app and a mobile app. The functionality that a client will provide will be first it will be used to display UI and the response of our API in a proper way. Moreover, these clients can be the primary source of our data gathering process as the user will be interacting with the client and not the API directly.
+Example 1:
+Netflix is a media service provider that produces movies,
+series, and TV shows. It is main revenue stream is the
+user’s subscription model which allows users to stream data
+anytime on a variety of internet-connected services. It is also
+considered one of the best data-driven companies nowadays.
+Example 2:
+Popcorn time is a service that provides access to movies on a torrent access basis. It represents a large, well-categorized database of sources to movies and TV series.
+*
 
 
 
