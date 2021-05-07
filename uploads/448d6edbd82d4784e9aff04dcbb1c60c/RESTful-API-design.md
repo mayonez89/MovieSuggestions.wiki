@@ -191,7 +191,6 @@ ___
 | DELETE    | api/genres/{genre}                          | App\Http\Controllers\GenreController@destroy                |
 | POST      | api/login                                   | App\Http\Controllers\LoginController@login                  |
 | POST      | api/logout                                  | App\Http\Controllers\LoginController@logout                 |
-| GET  | api/oauth2-callback                         | L5Swagger\Http\Controllers\SwaggerController@oauth2Callback |
 | POST      | api/profiles                                | App\Http\Controllers\ProfileController@store                |
 | GET  | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@show                 |
 | PUT | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@update               |
@@ -202,8 +201,6 @@ ___
 | POST      | api/register                                | App\Http\Controllers\RegisterController@register            |
 | GET  | api/search                                  | App\Http\Controllers\SearchController@search                |
 | GET  | api/test-login                              | App\Http\Controllers\LoginController@test                   |
-| GET  | docs/asset/{asset}                          | L5Swagger\Http\Controllers\SwaggerAssetController@index     |
-| GET  | docs/{jsonFile?}                            | L5Swagger\Http\Controllers\SwaggerController@docs           | 
 
 
 ## API design
@@ -339,7 +336,7 @@ Connectedness:
 The project uses Hypermedia, specifically Siren; every resource in the web-service is reachable from the base resource by successive HTTP GET requests.
 
 Addressability:
-Every addressable unit carries an address/can be accessed via the URI. Each object can be accessed via it's identifier, for example the pattern /api/contents/{content} addresses the specific content; regarding the request method the action is determined: PUT will update the specific content, GET will show the specific content, while DELETE will unlink it from its dependencies and then mark it as deleted (using soft deletes).
+Every addressable unit carries an address/can be accessed via the URI. Each object can be accessed via its identifier, for example, the pattern /api/contents/{content} addresses the specific content; regarding the request method the action is determined: PUT will update the specific content, GET will show the specific content, while DELETE will unlink it from its dependencies and then mark it as deleted (using soft deletes).
 
 
 
@@ -349,4 +346,5 @@ Every addressable unit carries an address/can be accessed via the URI. Each obje
 |Made resource relation diagram| Hadi Mir| 3 hrs| 
 |tested APIs locally| Hadi Mir| 1 day| 
 |edge case discussion with team | Hadi Mir| 5 hrs| 
-|||| 
+|Planning&mapping the endpoints to the application|Arnold Ujhazi|16 hrs| 
+|Researching commenting tools and adding Swagger with examples|Arnold Ujhazi|10 hrs|
