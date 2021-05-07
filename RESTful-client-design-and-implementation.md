@@ -291,4 +291,4 @@ Draw the screen workflow of your client (which are the possible screens that you
 |UI development| Hadi Mir| 6 days| 
 |API integration| Hadi Mir| 4 days| 
 |testing locally| Hadi Mir|2 days|
-||| 
+|Assistance through connecting with the API and various debugs|Arnold Ujhazi|6 hrs| 
