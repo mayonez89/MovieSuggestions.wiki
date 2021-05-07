@@ -76,8 +76,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
-Our application can be improved in multiple ways both on client side and on server side. For the client we would like to improve the UI by making it responsive and add better visuals and use the hypermedia in every request and for server side we would like to add more functionality such as profile based search,comments, ratings etc. moreover we would like to develop multiple clients such as mobile apps. 
+:pencil2:
+Our application can be improved in multiple ways, both on the client-side and on the server-side. For the client, we could improve the UI by making it responsive and by adding better visuals and exploiting hypermedia usage even more. For the server-side, we would like to add more functionality such as profile-based search, comments, ratings, likes, etc. Moreover, we could develop multiple clients, such as mobile apps. 
 
 
 
@@ -117,7 +117,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
-We would have planned it better and not made it hard for ourselves. However, during the project, we got a good idea about hypermedia and its uses and we realized the importance of documentation as well.
+We would have planned it better and not made it hard for ourselves. However, during the project, we got a good idea about hypermedia and its uses and we realized the importance of documentation, team coordination, and compromises as well.
 
 
 ## Comments about the project
@@ -156,7 +156,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
-The main difficulty that we faced was the shortage of team members as one of the member dropped out in the middle of project without contributing anything. We would like to say that documenting the project was a bit hard as it asked for so much details, actual work did not contribute much to the grade it was all about documentation. Also setting projects separately for every team member was a little troublesome it would have been easy if we could have a centralized database. 
+The main difficulty that we faced was the shortage of team members - as one of the members dropped out in the middle of our project, without contributing anything. We would like to say that documenting the project was a bit hard as it asked for so many details, while actual programming work did not contribute much to the grade; it was all about the documentation. Also setting projects separately for every team member was a little troublesome - it would have been easier if we could have at least a centralized database. 
 
 
 
@@ -195,13 +195,11 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
-There is a lot of room for improvement in this course. Before enrolling course, we had a different expectation from the course as we thought it would be more about coding regardless of that we enjoyed the exercises and lectures also we learned a lot of new stuff such as HATEOAS etc. The recorded lectures were pretty helpful during the course.
+There is a lot of room for improvement in this course. Before enrolling course, we had different expectations from the course, as we thought it would be more about coding. Regardless of that, we enjoyed the exercises and lectures; also we learned a lot of new stuff such as hypermedia, HATEOAS, etc. The recorded lectures were really helpful during the course, and the course staff responses were really quick responding to our issues each time.
+One devastating thing to find out was that related work cannot be accredited through this course - especially because both team members have enough experience in web development. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Editing wiki| Hadi Mir| 10 hrs| 
 |Editing Wiki|Arnold| 10 hrs| 
-|||| 
-|||| 
-|||| 
