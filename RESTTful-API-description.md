@@ -235,10 +235,9 @@ The OMDb API is a web service to obtain movie information, It uses RESTful archi
 
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
+|**Task** | **Student**|**Time spent**|
 |:------: |:----------:|:----------------:|
 |Application backend feature discussion with others| Hadi Mir| 4-5 hrs| 
 |Application frontend feature discussion with others| Hadi Mir| 2-3 hrs| 
 |Existing tech survey| Hadi Mir| 3 hrs| 
-|||| 
-|||| 
+|Initial research, planning, and team calls|Arnold Ujhazi|8 hrs|
