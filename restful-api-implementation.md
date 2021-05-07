@@ -164,7 +164,7 @@ In this section you can get a maximum of <strong>5.5</strong> points:
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+:pencil2: *The API is deployed to a server, <a href="http://18.196.196.249/api/contents/" target="_blank">click here</a> to see an example. Accordingly to the table above, you can look up other endpoints. The server address is: http://18.196.196.249/ - use this as a prefix for routes.*
 
 ### RESTful API testing
 <details>
