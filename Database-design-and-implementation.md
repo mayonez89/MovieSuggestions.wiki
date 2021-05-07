@@ -903,12 +903,11 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Plan the DB structure|Arnold Ujhazi|1 day|
+|Plan and later editing the DB structure|Arnold Ujhazi|1 day + 5hrs|
 |Create migrations and models|Arnold Ujhazi|2 days| 
-|Generate exports (visuals - ER model & HTML DB image)|Arnold Ujhazi|2 hours| 
-|Write the README.md for the backend|Arnold Ujhazi|2 hours| 
-|Look up and "seed" example data to the DB (3 tables)|Arnold Ujhazi|4 hours| 
-|Write example tests to cover each scenario (minimalistic, so it can be reused)|Arnold Ujhazi|1 day|
+|Generate exports (visuals - ER model & HTML DB image)|Arnold Ujhazi|2 hrs| 
+|Write the README.md for the backend|Arnold Ujhazi|2 hrs| 
+|Look up and "seed" example data to the DB (3 tables)|Arnold Ujhazi|4 hrs|
 |Added dummy data in DB |Hadi Mir| 5 hrs|
 |Planned DB tables and columns with other members|Hadi Mir| 1 day|
 |Filled up the description of tables and individual columns |Hadi Mir| 2 hrs| 
