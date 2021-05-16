@@ -101,6 +101,10 @@ A list of all implemented resources. Consider that not all resources that you ha
 | POST      | api/users/{user}/favorites              | App\Http\Controllers\FavoritesController@store              |
 | DELETE    | api/users/{user}/favorites/{favorite}   | App\Http\Controllers\FavoritesController@destroy            |
 | PUT       | api/update-password                     | App\Http\Controllers\ProfileController@updatePassword       |
+| POST      | api/profiles                            | App\Http\Controllers\ProfileController@store                |
+| DELETE    | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@destroy              |
+| GET  | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@show                 |
+| PUT | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@update               |
 
 ## Resources implementation
 <details>
