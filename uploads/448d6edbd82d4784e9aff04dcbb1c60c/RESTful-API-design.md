@@ -274,7 +274,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 
-:pencil2: <strong>/api/documentation </strong>
+:pencil2: <strong> <a href="http://18.196.196.249/api/documentation" target="_blank">Click here to see the documentation.</a></strong>
  
 
 
@@ -328,12 +328,12 @@ You can get a maximum of 8.0 points in this section:
 
 Uniform interface:
 The project is entirely resource-based: each individual resource is defined in requests using URIs as identifiers.
-Each response contains enough information to modify or delete the resource on th server (if the client has permission to do so)
+Each response contains enough information to modify or delete the resource on the server (if the client has permission to do so)
 Hypermedia as the Engine of Application State (HATEOAS):
-Clients deliver the state via body contents, query-string parameters, request headers and the requested URI. Services deliver state to clients via body content, response codes, and response headers.
+Clients deliver the state via body contents, query-string parameters, request headers, and the requested URI. Services deliver the state to clients via body content, response codes, and response headers.
 
 Connectedness:
-The project uses Hypermedia, specifically Siren; every resource in the web-service is reachable from the base resource by successive HTTP GET requests.
+The project uses Hypermedia, specifically Siren; every resource in the web service is reachable from the base resource by successive HTTP GET requests.
 
 Addressability:
 Every addressable unit carries an address/can be accessed via the URI. Each object can be accessed via its identifier, for example, the pattern /api/contents/{content} addresses the specific content; regarding the request method the action is determined: PUT will update the specific content, GET will show the specific content, while DELETE will unlink it from its dependencies and then mark it as deleted (using soft deletes).
@@ -347,4 +347,5 @@ Every addressable unit carries an address/can be accessed via the URI. Each obje
 |tested APIs locally| Hadi Mir| 1 day| 
 |edge case discussion with team | Hadi Mir| 5 hrs| 
 |Planning&mapping the endpoints to the application|Arnold Ujhazi|16 hrs| 
-|Researching commenting tools and adding Swagger with examples|Arnold Ujhazi|10 hrs|
+|Researching documenting tools and adding Swagger with examples|Arnold Ujhazi|10 hrs|
+|Documenting the project|Arnold Ujhazi|3 days|
