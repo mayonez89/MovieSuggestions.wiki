@@ -282,6 +282,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/10.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/11.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/12.png"></img>
+<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/13.png"></img>
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
