@@ -201,7 +201,7 @@ ___
 | POST      | api/register                                | App\Http\Controllers\RegisterController@register            |
 | GET  | api/search                                  | App\Http\Controllers\SearchController@search                |
 | GET  | api/test-login                              | App\Http\Controllers\LoginController@test                   |
-
+| PUT       | api/update-password                     | App\Http\Controllers\ProfileController@updatePassword       |
 
 ## API design
 
