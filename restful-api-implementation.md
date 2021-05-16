@@ -96,15 +96,11 @@ A list of all implemented resources. Consider that not all resources that you ha
 | DELETE    | api/genres/{genre}                      | App\Http\Controllers\GenreController@destroy                |
 | POST      | api/login                               | App\Http\Controllers\LoginController@login                  |
 | POST      | api/logout                              | App\Http\Controllers\LoginController@logout                 |
-| POST      | api/profiles                            | App\Http\Controllers\ProfileController@store                |
-| DELETE    | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@destroy              |
-| GET  | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@show                 |
-| PUT | api/profiles/{profile}                  | App\Http\Controllers\ProfileController@update               |
 | POST      | api/register                            | App\Http\Controllers\RegisterController@register            |
 | GET  | api/users/{user}/favorites              | App\Http\Controllers\FavoritesController@index              |
 | POST      | api/users/{user}/favorites              | App\Http\Controllers\FavoritesController@store              |
 | DELETE    | api/users/{user}/favorites/{favorite}   | App\Http\Controllers\FavoritesController@destroy            |
-
+| PUT       | api/update-password                     | App\Http\Controllers\ProfileController@updatePassword       |
 
 ## Resources implementation
 <details>
