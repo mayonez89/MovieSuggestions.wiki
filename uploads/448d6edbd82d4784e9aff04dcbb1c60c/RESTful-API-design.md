@@ -125,7 +125,9 @@ You can get a maximum of 2.5 points after completing this section.
 |profile               |api/profiles/{profile} | access individual profile|
 |favorites              |api/users/{user}/favorites | access favorites of a user|
 
-<b>add text </b>
+<b>
+'users/user' is another resource the project implements, but due to specific URLs, there is no unique URL to the resource. URL examples: /api/register, api/login, api/logout. More details in the next question.
+ </b>
 
 
 :pencil2: 
@@ -170,37 +172,35 @@ ___
 :pencil2: *This table might serve you as a guide*
 
 
-|     **Methods**    | **URL**|**Location**| 
-|:------: |:------:|:-----:|
-| POST      | api/contents                                | App\Http\Controllers\ContentController@store                |
-| GET       | api/contents                                | App\Http\Controllers\ContentController@index                |
-| DELETE    | api/contents/{content}                      | App\Http\Controllers\ContentController@destroy              |
-| PUT  | api/contents/{content}                      | App\Http\Controllers\ContentController@update               |
-| GET  | api/contents/{content}                      | App\Http\Controllers\ContentController@show                 |
-| PUT       | api/contents/{content}/genres               | App\Http\Controllers\ContentGenreController@update          |
-| GET  | api/contents/{content}/genres               | App\Http\Controllers\ContentGenreController@index           |
-| POST      | api/contents/{content}/ratings              | App\Http\Controllers\RatingController@store                 |
-| GET  | api/contents/{content}/ratings              | App\Http\Controllers\RatingController@index                 |
-| PUT | api/contents/{content}/ratings/{rating}     | App\Http\Controllers\RatingController@update                |
-| GET  | api/documentation                           | L5Swagger\Http\Controllers\SwaggerController@api            |
-| GET  | api/genres                                  | App\Http\Controllers\GenreController@index                  |
-| POST      | api/genres                                  | App\Http\Controllers\GenreController@store                  |
-| GET  | api/genres/{genre}                          | App\Http\Controllers\GenreController@show                   |
-| PUT | api/genres/{genre}                          | App\Http\Controllers\GenreController@update                 |
-| DELETE    | api/genres/{genre}                          | App\Http\Controllers\GenreController@destroy                |
-| POST      | api/login                                   | App\Http\Controllers\LoginController@login                  |
-| POST      | api/logout                                  | App\Http\Controllers\LoginController@logout                 |
-| POST      | api/profiles                                | App\Http\Controllers\ProfileController@store                |
-| GET  | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@show                 |
-| PUT | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@update               |
-| DELETE    | api/profiles/{profile}                      | App\Http\Controllers\ProfileController@destroy              |
-| GET | api/users/{user}/favorites | App\Http\Controllers\FavoritesController@index |
-| POST | api/users/{user}/favorites | App\Http\Controllers\FavoritesController@store |
-| DELETE | api/users/{user}/favorites/{favorite} | App\Http\Controllers\FavoritesController@destroy |
-| POST      | api/register                                | App\Http\Controllers\RegisterController@register            |
-| GET  | api/search                                  | App\Http\Controllers\SearchController@search                |
-| GET  | api/test-login                              | App\Http\Controllers\LoginController@test                   |
-| PUT       | api/update-password                     | App\Http\Controllers\ProfileController@updatePassword       |
+|     **Methods**    | **URL**|**Location**| **Description**|
+|:------: |:------:|:-----:|:-----:|
+| POST | api/contents | App\Http\Controllers\ContentController@store | create a new content |
+| GET | api/contents | App\Http\Controllers\ContentController@index | get all contents |
+| DELETE | api/contents/{content} | App\Http\Controllers\ContentController@destroy | delete a content |
+| PUT | api/contents/{content} | App\Http\Controllers\ContentController@update | update an existing content |
+| GET | api/contents/{content} | App\Http\Controllers\ContentController@show | get a specific  content |
+| PUT | api/contents/{content}/genres | App\Http\Controllers\ContentGenreController@update | update the content genres|
+| GET | api/contents/{content}/genres | App\Http\Controllers\ContentGenreController@index | get the content genres|
+| POST | api/contents/{content}/ratings | App\Http\Controllers\RatingController@store | add the rating to the specific content|
+| GET | api/contents/{content}/ratings | App\Http\Controllers\RatingController@index | get the content reatnig|
+| PUT | api/contents/{content}/ratings/{rating} | App\Http\Controllers\RatingController@update | update the content rating|
+| GET  | api/genres | App\Http\Controllers\GenreController@index |  update the content genres|
+| POST | api/genres | App\Http\Controllers\GenreController@store | create genre list|
+| GET  | api/genres/{genre} | App\Http\Controllers\GenreController@show | get all the existing genres|
+| PUT | api/genres/{genre} | App\Http\Controllers\GenreController@update | update the list of existing genres|
+| DELETE | api/genres/{genre} | App\Http\Controllers\GenreController@destroy | Delete a genre|
+| POST | api/login | App\Http\Controllers\LoginController@login |user login|
+| POST | api/logout | App\Http\Controllers\LoginController@logout |user logout |
+| POST | api/profiles | App\Http\Controllers\ProfileController@store | create a new profile for user |
+| GET  | api/profiles/{profile} | App\Http\Controllers\ProfileController@show | get user profile (only your own profile)|
+| PUT | api/profiles/{profile} | App\Http\Controllers\ProfileController@update | update user profile|
+| DELETE    | api/profiles/{profile} | App\Http\Controllers\ProfileController@destroy | delete your profile |
+| GET | api/users/{user}/favorites | App\Http\Controllers\FavoritesController@index | get user favorites |
+| POST | api/users/{user}/favorites | App\Http\Controllers\FavoritesController@store | add user favorites|
+| DELETE | api/users/{user}/favorites/{favorite} | App\Http\Controllers\FavoritesController@destroy |delete user favorites
+| POST | api/register | App\Http\Controllers\RegisterController@register | create a user|
+| GET  | api/search | App\Http\Controllers\SearchController@search | search content |
+| PUT | api/update-password | App\Http\Controllers\ProfileController@updatePassword | update user password|
 
 ## API design
 
