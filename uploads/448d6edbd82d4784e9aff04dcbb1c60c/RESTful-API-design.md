@@ -326,10 +326,9 @@ You can get a maximum of 8.0 points in this section:
 :pencil2: REST is stateless. That means the communication between the server and the client contains all the information needed to perform a request. No session state is kept in the server, but entirely on the client's side. Since some of the resources require authentication, the client will be given a hash code to do so. The hash is stored in the database, and used to authenticate clients within each request, in order to check accessibility rights.
 
 Uniform interface:
-The project is entirely resource-based: each individual resource is defined in requests using URIs as identifiers.
-Each response contains enough information to modify or delete the resource on the server (if the client has permission to do so)
-Hypermedia as the Engine of Application State (HATEOAS):
-Clients deliver the state via body contents, query-string parameters, request headers, and the requested URI. Services deliver the state to clients via body content, response codes, and response headers.
+In ReSTful architecture uniform interface means that along with the data server responses should also contain available actions and resources. In simpler terms, querying resources should allow the client to request other actions and resources without knowing them in advance.
+
+
 
 Connectedness:
 The project uses Hypermedia, specifically Siren; every resource in the web service is reachable from the base resource by successive HTTP GET requests.
