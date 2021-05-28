@@ -113,8 +113,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
-
+:pencil2:  
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |contents              |     api/contents                      | access all the movies             |
@@ -124,9 +123,9 @@ You can get a maximum of 2.5 points after completing this section.
 |Genre                 |     api/genres/{genre}                | access individual genres |
 |profiles              | api/profiles                           | access all the profiles (for admin) |
 |profile               |api/profiles/{profile} | access individual profile|
+|favorites              |api/users/{user}/favorites | access favorites of a user|
 
-
-
+<b>add text </b>
 
 
 :pencil2: 
