@@ -829,7 +829,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+:pencil2: *You do not need to write anything in this section, just complete the implementation.* <a href="https://github.com/mayonez89/MovieSuggestions/blob/main/Database/schema.sql" target="_blank">DB SCHEMA</a>
 
 ### Database testing
 ---
