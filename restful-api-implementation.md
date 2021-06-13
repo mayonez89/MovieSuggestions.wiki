@@ -224,7 +224,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+:pencil2: You can find the postman collection of API in [Postman Collection](https://github.com/mayonez89/MovieSuggestions/blob/main/Documentation/Movie%20suggestions%20API.postman_collection.json)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
